@@ -1,0 +1,6 @@
+{
+  "name": "Coca-Cola Showcase",
+  "description": "An immersive, cinematic Coca-Cola website featuring a high-definition video background, responsive interaction, dynamic product details, and a bold refreshing aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

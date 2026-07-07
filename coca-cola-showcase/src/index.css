@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-coke-red: #E61C24;
+  --color-coke-dark: #990B11;
+  --color-coke-black: #0D0203;
+  --color-coke-gold: #F4C430;
+}
+
+/* Custom glow effects and scrollbar hiding */
+.glow-text {
+  text-shadow: 0 0 20px rgba(230, 28, 36, 0.6);
+}
+
+.glow-button {
+  box-shadow: 0 0 15px rgba(230, 28, 36, 0.4);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
